@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Google</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="index.css" />
+
+    <style>
+      .img-cont {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+      }
+      span {
+        font-size: 18px;
+        color: rgb(40, 106, 250);
+      }
+      span:hover {
+        cursor: default;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">Search</a>
+      <a href="GoogleAdv.html">Advanced Search</a>
+    </nav>
+
+    <div class="main-content">
+      <div class="img-cont">
+        <img
+          src="https://images.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png"
+          alt="GoogleImg"
+        />
+        <span> Images </span>
+      </div>
+      <form action="https://images.google.com/search?q&tbm=isch" method="get">
+        <input type="hidden" name="tbm" value="isch" />
+        <div class="input-cont">
+          <i class="bi bi-search"></i>
+          <input type="text" name="q" required />
+        </div>
+        <div class="btn-cont">
+          <button type="submit">Google Search</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>

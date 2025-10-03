@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 2rem;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+#logo {
+  width: 100px;
+  height: auto;
+}
+
+a,
+button {
+  font-size: 15px;
+  line-height: 24px;
+  font-weight: 500;
+  color: rgb(59, 59, 59);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.nav-links {
+  width: 10rem;
+
+  display: flex;
+  justify-content: space-evenly;
+}
+
+h2 {
+  font-weight: 500;
+  color: rgb(217, 48, 37);
+}
+
+.container {
+  border-top: 1px solid grey;
+
+  display: grid;
+  grid-template-columns: 50% 50%;
+  padding: 10px;
+}
+.small-text {
+  margin-top: 1.5rem;
+  color: rgb(119, 119, 119);
+  font-weight: bold;
+  font-size: 13px;
+  text-align: center;
+}
+
+.medium-text {
+  color: rgb(51, 51, 51);
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  justify-content: center;
+
+  align-items: center;
+}
+label {
+  padding: 1rem;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 20% 48% 20%;
+  font-size: 14px;
+  line-height: 16px;
+  color: rgb(34, 34, 34);
+}
+span {
+  font-size: 11px;
+  color: rgb(85, 85, 85);
+}
+input {
+  width: 90%;
+  height: 30px;
+}
+button {
+  background-color: rgb(76, 142, 251);
+  outline: 0.5px solid rgb(42, 104, 202);
+  border: none;
+  color: white;
+  margin-left: 14rem;
+  font-weight: bold;
+  font-size: 13px;
+  line-height: 11px;
+  padding: 5px 10px 5px 10px;
+  border-radius: 2px;
+}
+
+button:hover {
+  background-color: rgb(66, 99, 209);
+}
